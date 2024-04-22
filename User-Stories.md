@@ -24,5 +24,5 @@
 * As a logged-in user, I want to update my delivery address post-order to ensure that my products are delivered to the correct location.
 * As a logged-in user, I want to delete my order within a specified timeframe, such as two hours after placing it, in case I change my mind.
 
-# Search
+# Search (Bonus)
 * As a user (logged in or not), I want to search for specific products so that I can quickly find what I am looking for on the platform.
