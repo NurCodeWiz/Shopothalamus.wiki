@@ -1,1 +1,0 @@
-Shopothalamus db shema:
