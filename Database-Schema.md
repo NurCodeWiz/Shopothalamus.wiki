@@ -1,4 +1,5 @@
 
-![image](https://github.com/NurCodeWiz/Shopothalamus/assets/147545047/d8a460b3-5ba2-43ec-9baa-9fae43be626f)
+![image](https://github.com/NurCodeWiz/Shopothalamus/assets/147545047/41dd612f-07ff-4159-9d2d-08a1baee3431)
+
 
 
