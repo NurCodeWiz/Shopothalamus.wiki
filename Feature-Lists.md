@@ -12,7 +12,7 @@ Shopothalamus is a place to buy and sell items. It is also a clone of Amazon.
 
 * Logged in user can create new reviews on items.
 * All users can read any reviews on items.
-* Logged in user can delete review that they created.
+* Logged in user can update and delete review that they created.
 
 
 ## 3. Cart - (CRUD)
